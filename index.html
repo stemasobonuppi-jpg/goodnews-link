@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="refresh" content="0; url=https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/">
+<meta http-equiv="refresh" content="4; url=https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/">
 <meta name="robots" content="noindex">
 <title>Good News Daily 🌱</title>
 <style>
@@ -19,6 +19,16 @@ text-decoration:none}
 <h1 style="font-size:20px;font-weight:600">Atlanta Hospital Becomes First in US History to Perform 1,000 Transplants in a Single Year</h1>
 <a class="btn" href="https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/">Read the full story</a>
 </main>
-<script>location.replace("https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/");</script>
+<script>
+(function () {
+  var fallback = "https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/", done = false;
+  function go(u) { if (!done) { done = true; location.replace(u); } }
+  setTimeout(function () { go(fallback); }, 2500);
+  fetch("latest.json?t=" + Date.now(), {cache: "no-store"})
+    .then(function (r) { return r.json(); })
+    .then(function (d) { go(/^https?:\/\//.test(d.url || "") ? d.url : fallback); })
+    .catch(function () { go(fallback); });
+})();
+</script>
 </body>
 </html>
